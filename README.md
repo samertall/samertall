@@ -10,7 +10,7 @@ I design and build products that help people make decisions, from sending a paym
 
 [**Portfolio**](https://samertall.com/) &nbsp; / &nbsp; [**Case studies**](https://samertall.com/case-studies/) &nbsp; / &nbsp; [**LinkedIn**](https://www.linkedin.com/in/samertallauze/)
 
-<a href="https://www.linkedin.com/in/samertallauze/"><img src="https://img.shields.io/badge/Open_to-lead_product_design_roles-F7C948?style=flat-square&amp;labelColor=0B0F14" alt="Open to lead product design roles" /></a>
+🟡 **Open to lead product design roles**
 
 </div>
 
